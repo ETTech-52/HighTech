@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Ginger Hitech Homepage | Enterprise IT Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#242e42",
+                        "skyfall": "#29629b",
+                        "background-light": "#fafafa",
+                        "background-dark": "#22252a",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .max-w-\[1280px\] {
+            max-width: 1400px !important;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-primary dark:text-gray-100 antialiased">
+    <!-- Top Navigation Bar -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-[1440px] mx-auto flex items-center justify-between px-6 py-3">
+            <div class="flex items-center gap-10">
+                <div class="flex items-center gap-3">
+                    <div class="size-8 bg-primary rounded flex items-center justify-center text-white">
+                        <span class="material-symbols-outlined text-xl">account_tree</span>
+                    </div>
+                    <a href="index.html">
+                        <h2 class="text-xl font-bold tracking-tight text-primary dark:text-white">
+                            Hitech Park</h2>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-6">
+                    <a class="text-sm font-semibold text-primary  py-1" href="products.html">Products</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4 flex-1 justify-end max-w-lg">
+                <div class="relative w-full max-w-xs">
+                    <span
+                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm">search</span>
+                    <input
+                        class="w-full pl-10 pr-4 py-2 bg-gray-100 dark:bg-gray-800 border-none rounded-lg text-sm focus:ring-2 focus:ring-primary/20"
+                        placeholder="Search PN or model..." type="text" />
+                </div>
+                <button
+                    class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all whitespace-nowrap">
+                    Contact Sales
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-20 px-6 lg:px-10">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="flex flex-col gap-8 z-10">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 bg-skyfall/10 text-skyfall rounded-full text-xs font-bold tracking-wider uppercase">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-skyfall opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-skyfall"></span>
+                        </span>
+                        Enterprise Reliability Since 2005
+                    </div>
+                    <h1
+                        class="text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] text-primary dark:text-white">
+                        Powering <span class="text-skyfall">Enterprise Progress</span> with Reliable IT Infrastructure
+                    </h1>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 max-w-lg leading-relaxed">
+                        Precision-engineered IT solutions for global demands. Scalable storage, server management, and
+                        network excellence certified by industry leaders.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-primary text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-skyfall transition-all shadow-lg shadow-primary/20">
+                            Contact Sales
+                        </button>
+                        <button
+                            class="border-2 border-primary/10 dark:border-gray-700 px-8 py-4 rounded-lg font-bold text-base hover:bg-gray-50 dark:hover:bg-gray-800 transition-all">
+                            Explore Products
+                        </button>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-4 bg-gradient-to-tr from-skyfall/20 to-transparent rounded-3xl blur-2xl">
+                    </div>
+                    <div class="relative aspect-[4/3] bg-primary rounded-2xl overflow-hidden shadow-2xl border border-white/10"
+                        data-alt="Modern high-density data center server racks with blue LED lighting">
+                        <div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-60"
+                            data-alt="High-tech server room perspective with blinking lights"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-Umq3oNHL-7j3KsWGuFtxy92QSQv8XmmgV1ZyDHgS9K1_bpd9JbVRehfCIyvYgvGnsi9kW8OvvVtoxcEJQOu_nWUviE6bXdp_OMYt7H_CWdr2zv8wXi7IiWBbN0x-DJWqDgUZH5TqOF0Ph971oZnvUylCUsJ8X315gYZy2LePSapBQbNpekWi-dSPH9ZxqAlaFP2L7lqtmP94FVAf-IanYzLz8bfI2IFmwEx42hHIbT3fmyEL5-f_sklugFmmQdN42-CXXBUPn2E');">
+                        </div>
+                        <div
+                            class="absolute bottom-6 left-6 right-6 p-6 bg-white/10 backdrop-blur-md rounded-xl border border-white/20">
+                            <div class="flex justify-between items-end">
+                                <div>
+                                    <p class="text-white/60 text-xs font-bold uppercase tracking-widest mb-1">System
+                                        Status</p>
+                                    <p class="text-white text-xl font-bold">99.999% Uptime</p>
+                                </div>
+                                <div class="text-skyfall font-mono text-sm">G-HITECH_CORE_v4.2</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Why Choose Section (Value Props) -->
+    <section
+        class="bg-white dark:bg-background-dark/50 py-24 border-y border-gray-100 dark:border-gray-800 px-6 lg:px-10">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl font-extrabold tracking-tight mb-4">Why Global Enterprises Choose <span
+                            class="text-skyfall">Ginger Hitech</span></h2>
+                    <p class="text-gray-500 dark:text-gray-400">Our commitment to technical excellence and precision has
+                        made us a trusted partner for fortune 500 companies for nearly two decades.</p>
+                </div>
+                <div class="h-px flex-grow bg-gray-200 dark:bg-gray-800 mx-8 hidden lg:block"></div>
+                <div class="text-skyfall font-bold text-sm tracking-widest uppercase">The Pillars of Trust</div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="group p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-gray-900/50 hover:border-skyfall transition-all hover:shadow-xl hover:shadow-skyfall/5">
+                    <div
+                        class="size-14 rounded-xl bg-primary text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">history</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">18+ Years of Expertise</h3>
+                    <p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">Deep industry knowledge refined
+                        since 2005. We understand the evolution of IT infrastructure from the ground up.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="group p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-gray-900/50 hover:border-skyfall transition-all hover:shadow-xl hover:shadow-skyfall/5">
+                    <div
+                        class="size-14 rounded-xl bg-primary text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">verified_user</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Certified Enterprise Partners</h3>
+                    <p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">Direct alliances with global
+                        technology leaders ensuring we provide original, high-spec equipment and official support.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="group p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-gray-900/50 hover:border-skyfall transition-all hover:shadow-xl hover:shadow-skyfall/5">
+                    <div
+                        class="size-14 rounded-xl bg-primary text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">language</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Scalable Global Solutions</h3>
+                    <p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">Infrastructure designed to grow.
+                        We deploy systems that handle current workloads while anticipating future scaling needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Solutions Section -->
+    <section class="py-24 px-6 lg:px-10">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <span class="h-1 w-12 bg-skyfall"></span>
+                <h2 class="text-2xl font-bold tracking-tight">Core Infrastructure Solutions</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Solution Card 1 -->
+                <div class="relative h-[400px] rounded-2xl overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Close up of enterprise storage drive array"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7zeJYs2wUMVBHWiKi8FvLlWf6_8QWa0Y_Dsbw9fyUOzlBCI3XaEKirJlkE8JuXIaNy_PTR6LQ1eotpq7S1HBx6tLGq7pF2BKWEQmO7Z4O2rlkx8g_4vdyZUbntIbSeIhxFVxk6YKXIJIjVnTjQlhjaPxgy1nczx2Dh3cC4E3sA-cD62r_eciTXxGt9E1kqFwbp4uRZwg1HXrt_lTbQW6xWCnm2VCghRLNDQ2CoB5XRt-yuQIRE_t5Zcbfqd5Iaf5UhWfKns3qWRI');">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 flex flex-col gap-4">
+                        <h4 class="text-2xl font-bold text-white">Enterprise Storage</h4>
+                        <p class="text-white/70 text-sm">Flash, Hybrid, and Object Storage systems engineered for 100%
+                            data availability.</p>
+                        <a class="text-skyfall font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Learn More <span
+                                class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Solution Card 2 -->
+                <div class="relative h-[400px] rounded-2xl overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Back of a server rack with neatly organized blue ethernet cables"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYglLfzkwtLzwF9PDtOfYXNsmIvAT6v96mvAayV28RaVJk6bonXBoIXghuFI6TqTtwKVa6aZNgokeqgtlcR6XVawUcO2A4NjKkVGj0G4xwdP2rZOmnBBjthNg5lPwdLT8KRjPHtBKoFt-P60NvY-FW4RVR6F57dD-HbGtX2hz1tBEqOyacCrTyCI5LOVKt-z75rGls3Z9t6eMLtjHPEDKXZtOYfCgmCUT7Ujj80B3Hi9NkkVn5upafeVJSyGAxvyv3vskAtG6YQCI');">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 flex flex-col gap-4">
+                        <h4 class="text-2xl font-bold text-white">Servers &amp; Computing</h4>
+                        <p class="text-white/70 text-sm">High-performance Rack, Blade, and Tower servers for
+                            virtualization and intensive workloads.</p>
+                        <a class="text-skyfall font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Learn More <span
+                                class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Solution Card 3 -->
+                <div class="relative h-[400px] rounded-2xl overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Optical fiber cables glowing with blue light in a network switch"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBUXYKwMXaFusUea9n1opPAtzObpFFAMum1yhTlj55GNFtWKeZrfTjktWRy5cLzg-08ql_y5U1aTh08ULaMyV-vAf2RZMghP0EnBRWN_NGyvUbXjiXgfDocCQsTWmjRS8DzJJPtAcG2HYpa0JJQGUjMUGm-3VNiGDcuquiLFlC_emOt4qsX_NE6lh-pThNSSQ1NN6vkoSFTQLUkGRG5ucMaJMpF5e4Di2KpOhGPlfm6MOe35RqFhB2CHIlG4NRcPaUj6rkL5HvExmg');">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 flex flex-col gap-4">
+                        <h4 class="text-2xl font-bold text-white">Networking</h4>
+                        <p class="text-white/70 text-sm">Next-gen switching, routing, and software-defined networking
+                            for seamless connectivity.</p>
+                        <a class="text-skyfall font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Learn More <span
+                                class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Partners Section -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900/20">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-10 text-center">
+            <h2 class="text-sm font-bold uppercase tracking-[0.2em] text-gray-400 mb-12">Our Technology Alliances</h2>
+            <div
+                class="flex flex-wrap justify-center items-center gap-12 lg:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Lenovo Logo Placeholder -->
+                <div class="text-2xl font-black text-primary dark:text-white flex items-center gap-2">
+                    <div class="h-6 w-1 bg-skyfall"></div> Lenovo
+                </div>
+                <!-- Huawei Logo Placeholder -->
+                <div class="text-2xl font-black text-primary dark:text-white flex items-center gap-2">
+                    <div class="h-6 w-1 bg-red-600"></div> HUAWEI
+                </div>
+                <!-- Cisco Logo Placeholder -->
+                <div class="text-2xl font-black text-primary dark:text-white flex items-center gap-2">
+                    <div class="h-6 w-1 bg-skyfall"></div> Cisco
+                </div>
+                <!-- Inspur Logo Placeholder -->
+                <div class="text-2xl font-black text-primary dark:text-white flex items-center gap-2">
+                    <div class="h-6 w-1 bg-skyfall"></div> Inspur
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-primary text-gray-400 py-20 px-6 lg:px-10">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid lg:grid-cols-4 gap-12 mb-16">
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-center gap-2">
+                        <div class="size-6 bg-white text-primary flex items-center justify-center rounded-sm">
+                            <span class="material-symbols-outlined text-xs">grid_view</span>
+                        </div>
+                        <span class="text-lg font-extrabold tracking-tighter text-white uppercase">Ginger Hitech</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Setting the standard for enterprise IT infrastructure since 2005. Reliable, scalable, and
+                        certified solutions for the modern age.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="hover:text-white transition-colors" href="#"><span
+                                class="material-symbols-outlined">public</span></a>
+                        <a class="hover:text-white transition-colors" href="#"><span
+                                class="material-symbols-outlined">hub</span></a>
+                        <a class="hover:text-white transition-colors" href="#"><span
+                                class="material-symbols-outlined">rss_feed</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-6">Solutions</h5>
+                    <ul class="flex flex-col gap-4 text-sm">
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Enterprise Storage</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Server Virtualization</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Cloud Infrastructure</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Network Security</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-6">Company</h5>
+                    <ul class="flex flex-col gap-4 text-sm">
+                        <li><a class="hover:text-skyfall transition-colors" href="#">About Ginger Hitech</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Contact Sales</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Partner Program</a></li>
+                        <li><a class="hover:text-skyfall transition-colors" href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-6">Global Presence</h5>
+                    <p class="text-sm mb-4">Serving enterprise clients globally from our regional hubs.</p>
+                    <div class="bg-white/5 p-4 rounded-lg border border-white/10" data-location="Global">
+                        <p class="text-xs font-bold text-white mb-2 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-xs">location_on</span> Head Office
+                        </p>
+                        <p class="text-xs italic leading-relaxed">Ginger Hitech Industry Co. Ltd.<br />Enterprise
+                            District, Technology Tower B</p>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-xs">© 2024 Ginger Hitech Industry Co. Ltd. All Rights Reserved.</p>
+                <div class="flex gap-8 text-xs">
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="#">Compliance</a>
+                    <a class="hover:text-white transition-colors" href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

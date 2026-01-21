@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Enterprise Product Catalog | Ginger Hitech</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#24598f",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1a1a1a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#101419] dark:text-gray-100 min-h-screen">
+    <!-- Top Navigation Bar -->
+    <header
+        class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-[1440px] mx-auto flex items-center justify-between px-6 py-3">
+            <div class="flex items-center gap-10">
+                <div class="flex items-center gap-3">
+                    <div class="size-8 bg-primary rounded flex items-center justify-center text-white">
+                        <span class="material-symbols-outlined text-xl">account_tree</span>
+                    </div>
+                    <a href="index.html">
+                        <h2 class="text-xl font-bold tracking-tight text-primary dark:text-white">Hitech Park</h2>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-6">
+                    <a class="text-sm font-semibold text-primary border-b-2 border-primary py-1"
+                        href="products.html">Products</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4 flex-1 justify-end max-w-lg">
+                <div class="relative w-full max-w-xs">
+                    <span
+                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm">search</span>
+                    <input
+                        class="w-full pl-10 pr-4 py-2 bg-gray-100 dark:bg-gray-800 border-none rounded-lg text-sm focus:ring-2 focus:ring-primary/20"
+                        placeholder="Search PN or model..." type="text" />
+                </div>
+                <button
+                    class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all whitespace-nowrap">
+                    Contact Sales
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-[1440px] mx-auto px-6 py-8">
+        <!-- Breadcrumbs -->
+        <nav class="flex items-center gap-2 mb-6">
+            <a class="text-gray-500 hover:text-primary text-sm flex items-center gap-1" href="#">
+                <span class="material-symbols-outlined text-sm">home</span>
+                Home
+            </a>
+            <span class="text-gray-300">/</span>
+            <span class="text-gray-900 dark:text-gray-100 text-sm font-medium">Product Catalog</span>
+        </nav>
+        <!-- Page Heading -->
+        <div class="mb-10 border-b border-gray-100 dark:border-gray-800 pb-8">
+            <h1 class="text-4xl font-black tracking-tight mb-3">Enterprise-Grade IT Infrastructure Portfolio</h1>
+            <p class="text-gray-500 dark:text-gray-400 max-w-3xl text-lg">High-performance hardware solutions engineered
+                for mission-critical enterprise workloads and modern data center environments.</p>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-10">
+            <!-- Sidebar Filters -->
+            <aside class="w-full lg:w-64 flex-shrink-0">
+                <div class="sticky top-24 space-y-8">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400">Categories</h3>
+                            <button class="text-[10px] text-primary font-bold hover:underline">CLEAR</button>
+                        </div>
+                        <div class="space-y-1">
+                            <label
+                                class="flex items-center gap-3 p-2 rounded-lg bg-primary/5 border border-primary/10 cursor-pointer group">
+                                <span
+                                    class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">storage</span>
+                                <span
+                                    class="text-sm font-semibold text-gray-900 dark:text-gray-100 flex-1">Storage</span>
+                                <span
+                                    class="text-[10px] font-bold text-primary bg-primary/10 px-1.5 py-0.5 rounded">24</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer group">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors">dns</span>
+                                <span class="text-sm font-medium text-gray-600 dark:text-gray-300 flex-1">Servers</span>
+                                <span class="text-[10px] font-bold text-gray-400">18</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer group">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors">router</span>
+                                <span
+                                    class="text-sm font-medium text-gray-600 dark:text-gray-300 flex-1">Infrastructure</span>
+                                <span class="text-[10px] font-bold text-gray-400">42</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Brand Manufacturers
+                        </h3>
+                        <div class="space-y-2">
+                            <label class="flex items-center gap-3 px-1">
+                                <input checked="" class="rounded border-gray-300 text-primary focus:ring-primary"
+                                    type="checkbox" />
+                                <span class="text-sm font-medium">Lenovo</span>
+                            </label>
+                            <label class="flex items-center gap-3 px-1">
+                                <input class="rounded border-gray-300 text-primary focus:ring-primary"
+                                    type="checkbox" />
+                                <span class="text-sm font-medium">Huawei</span>
+                            </label>
+                            <label class="flex items-center gap-3 px-1">
+                                <input class="rounded border-gray-300 text-primary focus:ring-primary"
+                                    type="checkbox" />
+                                <span class="text-sm font-medium">Cisco</span>
+                            </label>
+                            <label class="flex items-center gap-3 px-1">
+                                <input class="rounded border-gray-300 text-primary focus:ring-primary"
+                                    type="checkbox" />
+                                <span class="text-sm font-medium">Dell EMC</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-gray-50 dark:bg-gray-900 rounded-xl border border-gray-100 dark:border-gray-800">
+                        <span class="material-symbols-outlined text-primary mb-2">support_agent</span>
+                        <p class="text-sm font-bold mb-1">Need a custom quote?</p>
+                        <p class="text-xs text-gray-500 mb-3">Get in touch with our solutions architects for tailored
+                            configurations.</p>
+                        <button
+                            class="w-full text-xs font-bold py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-colors">Consult
+                            an Expert</button>
+                    </div>
+                </div>
+            </aside>
+            <!-- Product Grid -->
+            <div class="flex-1">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-xl font-bold">Storage Solutions <span class="text-gray-400 font-normal ml-2">(24
+                            results)</span></h2>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs font-bold text-gray-400">SORT BY:</span>
+                        <select class="text-xs font-bold bg-transparent border-none focus:ring-0 cursor-pointer">
+                            <option>Relevance</option>
+                            <option>Performance High to Low</option>
+                            <option>Newest Arrivals</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                    <!-- Product Card 1 -->
+                    <div
+                        class="group bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-xl transition-all flex flex-col">
+                        <div
+                            class="relative aspect-video bg-gray-100 dark:bg-gray-800 p-4 flex items-center justify-center overflow-hidden">
+                            <img alt="Enterprise NAS"
+                                class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal group-hover:scale-110 transition-transform duration-500"
+                                data-alt="Black enterprise network attached storage unit"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_GdN-dP35r2XSSFGtdQsV-0yWr6MGayLYthnkhkIXbm5iEFRn1urU3KIVbONVLB1Jdg7lapv7ZfvJAbDhPQm-PE9fuED9rM9TK7irQx_aoGwXiWyDsCde6G_ppNnkHU8vkD2XYS8TtSMipP6IJyHluyp6GmvLaIwUGYmxMED8nrNL-n_trNd1_R1qNLdt9l5S_Kyqu1Vo6NUiKDLNCw7li4UdO_j5d8gAes61Ok0en1btjWDNSEzORpN-T9Msb6CXk6IAYftk_mY" />
+                            <span
+                                class="absolute top-3 right-3 bg-green-100 text-green-700 text-[10px] font-black px-2 py-1 rounded-full flex items-center gap-1">
+                                <span class="size-1.5 bg-green-500 rounded-full animate-pulse"></span> IN STOCK
+                            </span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Storage /
+                                    Lenovo</span>
+                                <span class="text-xs text-gray-400 font-mono">PN: GX-8000-E</span>
+                            </div>
+                            <h3 class="text-lg font-bold mb-4 group-hover:text-primary transition-colors">GX-8000
+                                Enterprise NAS</h3>
+                            <ul class="space-y-3 mb-6 flex-1">
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Capacity</span>
+                                    <span class="font-bold">Up to 128TB Raw</span>
+                                </li>
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Throughput</span>
+                                    <span class="font-bold">1,200 MB/s</span>
+                                </li>
+                                <li class="flex items-center justify-between text-xs">
+                                    <span class="text-gray-500">Interface</span>
+                                    <span class="font-bold">Dual 10GbE SFP+</span>
+                                </li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gray-200 transition-colors">View
+                                    Specs</button>
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-primary text-white rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all">Request
+                                    Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div
+                        class="group bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-xl transition-all flex flex-col">
+                        <div
+                            class="relative aspect-video bg-gray-100 dark:bg-gray-800 p-4 flex items-center justify-center overflow-hidden">
+                            <img alt="Core Server"
+                                class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal group-hover:scale-110 transition-transform duration-500"
+                                data-alt="Silver high performance rack mounted server blade"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7GuMGsDX7BwjmKBSP5bJi3S8pZwNtMGHjRS-w3PlQfPPulgGzBEME-iJHZXciL5g6lh0YFh8jgXNt5vQBbKOeM8Sr1bAMb8TJ6cMEMY0HB1AYMhw9pLJSfI9zrTDsdHWnDlCp8u587m3rkfopBTc55Zo2iYUyav8I5WijFXHAs6q1JE7WcNSyCrg6Yah7e1tr4EcP3z6xlITcfYgFElHxRFe3WjqQPaOOjmB2HWIgZ9kfCJdXb6-bc9Oaj9y8KhbcPdLW9SNFq5c" />
+                            <span
+                                class="absolute top-3 right-3 bg-primary/10 text-primary text-[10px] font-black px-2 py-1 rounded-full">
+                                48H SHIP
+                            </span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Servers /
+                                    Huawei</span>
+                                <span class="text-xs text-gray-400 font-mono">PN: HV-210-GEN3</span>
+                            </div>
+                            <h3 class="text-lg font-bold mb-4 group-hover:text-primary transition-colors">HV-210 Core
+                                Server</h3>
+                            <ul class="space-y-3 mb-6 flex-1">
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Processor</span>
+                                    <span class="font-bold">Dual Xeon Scalable</span>
+                                </li>
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Memory</span>
+                                    <span class="font-bold">512GB DDR4 ECC</span>
+                                </li>
+                                <li class="flex items-center justify-between text-xs">
+                                    <span class="text-gray-500">Form Factor</span>
+                                    <span class="font-bold">1U Rackmount</span>
+                                </li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gray-200 transition-colors">View
+                                    Specs</button>
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-primary text-white rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all">Request
+                                    Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div
+                        class="group bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-xl transition-all flex flex-col">
+                        <div
+                            class="relative aspect-video bg-gray-100 dark:bg-gray-800 p-4 flex items-center justify-center overflow-hidden">
+                            <img alt="Core Switch"
+                                class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal group-hover:scale-110 transition-transform duration-500"
+                                data-alt="Blue enterprise networking core switch"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCzkSHZYCA7WPr8MI3ZRBEdIoJ3XlZbZOqctUfaroFAlVw3m9ZwMTZwHtNpYt8QJI53R0DxKDUqXzGH8weHR1DiPodfEOG5GxI9NqDgmHoLXcfmU3DVHXzO1D3yk0m-9v-HFtPepnhSLpbTTyLkQaVTsTDfQgpLGzFhZyUvhZh8OehBVSy6BX-mBYgSxa8s1cUrH-NO_mxDnDb5Df4MUggVR_yiZSW3HTq6D90204rJBA6zylSQ_l7z8yhR7uwbskpONiyW2SK1vU" />
+                            <span
+                                class="absolute top-3 right-3 bg-gray-100 text-gray-500 text-[10px] font-black px-2 py-1 rounded-full">
+                                SPECIAL ORDER
+                            </span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between mb-2">
+                                <span
+                                    class="text-[10px] font-bold text-primary uppercase tracking-tighter">Infrastructure
+                                    / Cisco</span>
+                                <span class="text-xs text-gray-400 font-mono">PN: CS-NX-9300</span>
+                            </div>
+                            <h3 class="text-lg font-bold mb-4 group-hover:text-primary transition-colors">Nexus 9300
+                                Switch</h3>
+                            <ul class="space-y-3 mb-6 flex-1">
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Ports</span>
+                                    <span class="font-bold">48x 25G SFP28</span>
+                                </li>
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Switching</span>
+                                    <span class="font-bold">2.0 Tbps</span>
+                                </li>
+                                <li class="flex items-center justify-between text-xs">
+                                    <span class="text-gray-500">Software</span>
+                                    <span class="font-bold">NX-OS / ACI Ready</span>
+                                </li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gray-200 transition-colors">View
+                                    Specs</button>
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-primary text-white rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all">Request
+                                    Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div
+                        class="group bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-xl transition-all flex flex-col">
+                        <div
+                            class="relative aspect-video bg-gray-100 dark:bg-gray-800 p-4 flex items-center justify-center overflow-hidden">
+                            <img alt="Modular Storage"
+                                class="object-contain w-full h-full mix-blend-multiply dark:mix-blend-normal group-hover:scale-110 transition-transform duration-500"
+                                data-alt="Row of modular storage drives in a data center"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpcAAYNqf5BzzzN3ZuYqy10yaBTT8CEG9EsQQnfXx3LXVliWI5PGz3q9Fukg31MzjOj1GAZEusa4NBrwYZDuCttl18BWOlA0vuo76CvA3q-FoSb8Cx6g9-gprIQQZ2D8SkQ39eUZGbo3p6PPNmW_Rp5Lpg-IldZYwDXzsoqS_v9f_a2Dcufk6YU73yULwZox4aqNyMPaDCql5IFmwiiC2Uo8yV03HqieGcmHj6yPu1OfG8QC0tJoP7p8HH4g-pblF4dASGCiJ-MJo" />
+                            <span
+                                class="absolute top-3 right-3 bg-green-100 text-green-700 text-[10px] font-black px-2 py-1 rounded-full flex items-center gap-1">
+                                <span class="size-1.5 bg-green-500 rounded-full"></span> IN STOCK
+                            </span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[10px] font-bold text-primary uppercase tracking-tighter">Storage /
+                                    Dell EMC</span>
+                                <span class="text-xs text-gray-400 font-mono">PN: PW-ME5024</span>
+                            </div>
+                            <h3 class="text-lg font-bold mb-4 group-hover:text-primary transition-colors">PowerVault
+                                ME5024</h3>
+                            <ul class="space-y-3 mb-6 flex-1">
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Drive Count</span>
+                                    <span class="font-bold">24x 2.5" Bays</span>
+                                </li>
+                                <li
+                                    class="flex items-center justify-between text-xs border-b border-gray-50 dark:border-gray-800 pb-2">
+                                    <span class="text-gray-500">Protocol</span>
+                                    <span class="font-bold">Fibre Channel/iSCSI</span>
+                                </li>
+                                <li class="flex items-center justify-between text-xs">
+                                    <span class="text-gray-500">Cache</span>
+                                    <span class="font-bold">16GB Per Controller</span>
+                                </li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gray-200 transition-colors">View
+                                    Specs</button>
+                                <button
+                                    class="text-xs font-bold py-2.5 bg-primary text-white rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all">Request
+                                    Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="mt-12 flex items-center justify-center gap-2">
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-800 text-gray-400 hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg bg-primary text-white font-bold">1</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-800 font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">2</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-800 font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">3</button>
+                    <span class="px-2 text-gray-400">...</span>
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-800 font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">8</button>
+                    <button
+                        class="size-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-800 text-gray-400 hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-gray-900/50 py-12">
+        <div class="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row justify-between gap-10">
+            <div class="max-w-xs">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="size-6 bg-primary/20 rounded flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined text-sm">account_tree</span>
+                    </div>
+                    <h2 class="text-sm font-bold tracking-tight text-primary dark:text-white">Ginger Hitech Industry Co.
+                        Ltd.</h2>
+                </div>
+                <p class="text-xs text-gray-500 leading-relaxed">
+                    A global leader in enterprise IT infrastructure, providing high-availability storage, server
+                    systems, and networking solutions for the digital age.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-10">
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Product
+                                Catalog</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Solution
+                                Design</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Technical
+                                Support</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Corporate</h4>
+                    <ul class="space-y-2">
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">About Ginger
+                                Hitech</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Case
+                                Studies</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="space-y-4 hidden sm:block">
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Privacy
+                                Policy</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors" href="#">Terms of
+                                Sale</a></li>
+                        <li><a class="text-xs text-gray-500 hover:text-primary transition-colors"
+                                href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-[1440px] mx-auto px-6 mt-12 pt-8 border-t border-gray-100 dark:border-gray-800 flex justify-between">
+            <p class="text-[10px] font-medium text-gray-400">© 2024 Ginger Hitech Industry Co. Ltd. All rights reserved.
+            </p>
+            <div class="flex gap-4">
+                <span
+                    class="material-symbols-outlined text-gray-400 text-sm cursor-pointer hover:text-primary">language</span>
+                <span
+                    class="material-symbols-outlined text-gray-400 text-sm cursor-pointer hover:text-primary">security</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
